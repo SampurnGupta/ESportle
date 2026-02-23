@@ -8,7 +8,8 @@
     "mongoose": "^6.7.4",
     "nodemon": "^2.0.19"
   },
-  "scripts":{
-    "start": "nodemon -L App.js"
+  "scripts": {
+    "dev": "nodemon -L App.js",
+    "start": "node App.js"
   }
 }

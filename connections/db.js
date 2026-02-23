@@ -1,5 +1,5 @@
 let mongoose = require('mongoose')
-let URI = "" // Add your connection string
+let URI = process.env.MONGO_URI || "mongodb://localhost:27017/ESportle"
 
 let connectdb = async () => {
     try {
